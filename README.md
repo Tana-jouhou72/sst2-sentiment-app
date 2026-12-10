@@ -1,3 +1,5 @@
+**English** | [日本語](README.ja.md)
+
 # SST-2 Sentiment Classifier (BERT)
 
 A terminal app that classifies English sentences as **positive** or **negative**, using a BERT model I fine-tuned with a **custom PyTorch training loop** (no `Trainer` API). The app runs locally or inside Docker.
@@ -69,6 +71,7 @@ The first run downloads the model (about 440 MB).
 
 ```
 sst2-sentiment-app/
+├── sst2_fine_tuning.ipynb  # training notebook (Colab)
 ├── predict.py        # terminal app
 ├── requirements.txt  # Python dependencies (pinned versions)
 ├── Dockerfile        # container build recipe
